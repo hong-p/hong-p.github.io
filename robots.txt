@@ -2,3 +2,4 @@
  User-agent: *
  Allow: /
  Sitemap: https://hong-p.github.io/sitemap.xml
+Sitemap: https://hong-p.github.io/mvno-calc/sitemap.xml
